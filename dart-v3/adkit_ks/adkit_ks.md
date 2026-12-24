@@ -1,0 +1,32 @@
+# adkit_ks
+
+**Tag**: ads, rewarded-video, mediation, kuaishou, ios, mobile
+
+## 简介
+
+Kuaishou Alliance (KSAdSDK) rewarded video adapter for AdKit.
+
+## 官网
+
+- 主页: https://github.com/matrix-ai-labs/adkit
+- 问题追踪: https://github.com/matrix-ai-labs/adkit/issues
+- pub.dev: https://pub.dev/packages/adkit_ks
+
+## 历史版本号
+
+- 0.2.4 (2026-12-12)
+- 0.2.3 (2026-12-12)
+- 0.2.2 (2026-12-12)
+- 0.2.1 (2026-12-12)
+- 0.2.0 (2026-11-19)
+- 0.1.0 (2026-11-15)
+
+## 获取地址
+
+- pub.dev: https://pub.dev/packages/adkit_ks
+- pub 安装: `dart pub add adkit_ks`
+- Flutter 安装: `flutter pub add adkit_ks`
+- 最新版本: 0.2.4
+- 最新版归档: https://pub.dev/api/archives/adkit_ks-0.2.4.tar.gz
+- 版本锁定: `adkit_ks: ^0.2.4`
+- 中央仓库: https://pub.dev/

@@ -1,0 +1,29 @@
+# quoit
+
+**Tag**: bug-reporting, feedback, testing, qa, mobile
+
+## 简介
+
+Flutter-first in-app bug reporting. Testers shake to report; the fix is verified on the reporter's own device.
+
+## 官网
+
+- 主页: https://quoit.dev
+- 源码仓库: https://github.com/quoit-dev/quoit-flutter/tree/main/quoit
+- pub.dev: https://pub.dev/packages/quoit
+
+## 历史版本号
+
+- 0.1.0-dev.3 (2026-12-14)
+- 0.1.0-dev.2 (2026-12-11)
+- 0.1.0-dev.1 (2026-12-10)
+
+## 获取地址
+
+- pub.dev: https://pub.dev/packages/quoit
+- pub 安装: `dart pub add quoit`
+- Flutter 安装: `flutter pub add quoit`
+- 最新版本: 0.1.0-dev.3
+- 最新版归档: https://pub.dev/api/archives/quoit-0.1.0-dev.3.tar.gz
+- 版本锁定: `quoit: ^0.1.0-dev.3`
+- 中央仓库: https://pub.dev/

@@ -1,0 +1,26 @@
+# lw_player_platform_interface
+
+**Tag**: library
+
+## 简介
+
+lwplayer 插件的通用平台接口。
+
+## 官网
+
+- 主页: https://github.com/yxgfcrp/fsplayer/tree/main/packages/fsplayer_platform_interface
+- pub.dev: https://pub.dev/packages/lw_player_platform_interface
+
+## 历史版本号
+
+- 1.0.0 (2026-12-10)
+
+## 获取地址
+
+- pub.dev: https://pub.dev/packages/lw_player_platform_interface
+- pub 安装: `dart pub add lw_player_platform_interface`
+- Flutter 安装: `flutter pub add lw_player_platform_interface`
+- 最新版本: 1.0.0
+- 最新版归档: https://pub.dev/api/archives/lw_player_platform_interface-1.0.0.tar.gz
+- 版本锁定: `lw_player_platform_interface: ^1.0.0`
+- 中央仓库: https://pub.dev/

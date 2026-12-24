@@ -1,0 +1,26 @@
+# greece_plate
+
+**Tag**: ui
+
+## 简介
+
+Greece's licence plates for the plate_core library — private, trailer, government, police and AFG motorcycle plates, themes, alphabet, advisory validator.
+
+## 官网
+
+- 源码仓库: https://github.com/ArAd1Beyranvand/greece_plate/tree/main/flutter
+- pub.dev: https://pub.dev/packages/greece_plate
+
+## 历史版本号
+
+- 0.1.0 (2026-11-04)
+
+## 获取地址
+
+- pub.dev: https://pub.dev/packages/greece_plate
+- pub 安装: `dart pub add greece_plate`
+- Flutter 安装: `flutter pub add greece_plate`
+- 最新版本: 0.1.0
+- 最新版归档: https://pub.dev/api/archives/greece_plate-0.1.0.tar.gz
+- 版本锁定: `greece_plate: ^0.1.0`
+- 中央仓库: https://pub.dev/
